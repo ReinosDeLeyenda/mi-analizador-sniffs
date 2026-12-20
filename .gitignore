@@ -1,0 +1,34 @@
+# Caché local y base de datos de rutas escaneadas
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+sniffs_cache.db
+.sniff_cache/
+
+# Entornos virtuales y archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Archivos de sniffs (por seguridad, para no subir GBs de capturas por error)
+*.pkt
+*.bin
+*.zip
+*.7z
+*.gz
+*.tar
+*.tgz
+*.sql
+*.txt
+!requirements.txt
+
+
+# Archivos del sistema operativo / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
